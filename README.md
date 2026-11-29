@@ -1,1 +1,1 @@
-# oop1
+A simple command-line application.

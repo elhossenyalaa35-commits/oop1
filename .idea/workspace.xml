@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="a2dc0a19-bd51-4c4c-91f0-36490d7425c7" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.000000011562271" />
+      <entry key="S2" value="1.0104871978349217" />
+      <entry key="S5" value="1.1878447981703428" />
+      <entry key="S10" value="1.585780204140963" />
+      <entry key="S30" value="2.8605526875453657" />
+      <entry key="S60" value="4.068071655579324" />
+      <entry key="M2" value="5.195897860945857" />
+      <entry key="M5" value="6.8346458255187725" />
+      <entry key="M10" value="10.772566910228683" />
+      <entry key="M15" value="15.193474479353878" />
+      <entry key="M30" value="26.243720626891907" />
+      <entry key="H1" value="43.127469186198866" />
+      <entry key="H2" value="66.42729922429888" />
+      <entry key="H4" value="89.12853636019398" />
+      <entry key="D1" value="119.21699620981401" />
+      <entry key="W1" value="125.8449011677458" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="4.815802178359849E-170" />
+      <entry key="MS500" value="1.3694156217351365E-34" />
+      <entry key="S2" value="3.5695325295469917E-9" />
+      <entry key="S5" value="5.280168079705005E-4" />
+      <entry key="S10" value="0.031094406002302774" />
+      <entry key="S30" value="0.4938690032492622" />
+      <entry key="S60" value="0.9924989398117899" />
+      <entry key="M2" value="1.4103140547060349" />
+      <entry key="M5" value="1.9515909443984476" />
+      <entry key="M10" value="3.077098300993678" />
+      <entry key="M15" value="4.211652138069373" />
+      <entry key="M30" value="6.737979756825573" />
+      <entry key="H1" value="10.433386951252222" />
+      <entry key="H2" value="15.870667047411986" />
+      <entry key="H4" value="21.42746258790957" />
+      <entry key="D1" value="29.0108238198269" />
+      <entry key="W1" value="30.7041944808981" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.6973718331752027" />
+      <entry key="MS500" value="0.9304496688096734" />
+      <entry key="S2" value="0.9924928995940775" />
+      <entry key="S5" value="1.1773006787940743" />
+      <entry key="S10" value="1.5937374591316396" />
+      <entry key="S30" value="3.278025344872256" />
+      <entry key="S60" value="4.981203672314856" />
+      <entry key="M2" value="6.547708375555577" />
+      <entry key="M5" value="8.752973540781468" />
+      <entry key="M10" value="13.822229109541366" />
+      <entry key="M15" value="19.379011113124864" />
+      <entry key="M30" value="32.95926067280485" />
+      <entry key="H1" value="53.54240559022381" />
+      <entry key="H2" value="82.2835267693783" />
+      <entry key="H4" value="110.54617959126898" />
+      <entry key="D1" value="148.22560252986992" />
+      <entry key="W1" value="156.54876049483136" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MQ51AXvfmcHkxOutUyKIm6Nj5Q" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Dart Command Line App.task_4.dart.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;dart.analysis.tool.window.visible&quot;: &quot;false&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
+  }
+}</component>
+  <component name="RunManager">
+    <configuration name="task_4.dart" type="DartCommandLineRunConfigurationType" factoryName="Dart Command Line Application">
+      <option name="filePath" value="$PROJECT_DIR$/bin/task_4.dart" />
+      <option name="workingDirectory" value="$PROJECT_DIR$" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="a2dc0a19-bd51-4c4c-91f0-36490d7425c7" name="Changes" comment="" />
+      <created>1795269735905</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795269735905</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
